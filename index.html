@@ -468,16 +468,16 @@ html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
     </div>
     <div class="grid3" id="projGrid">
 
-      <article class="card proj featured rv" data-cat="systems cyber">
-        <div class="cat">Systems · Flagship Build in Progress</div>
-        <h3>Building Nitin-OS — My Own Operating System</h3>
-        <p>A personal Debian-based, terminal-only live OS that I'm designing and building myself — with
-        17 custom commands, headless Chrome and Cloudflared support, SHA-256-verified updates, and
-        automated BIOS + UEFI boot tests through GitHub Actions. Currently in active development.</p>
+      <a class="card proj featured rv" data-cat="systems cyber" href="https://github.com/nitinsaini0008/Nitin-OS" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;display:block">
+        <div class="cat">Systems · Flagship · Released</div>
+        <h3>Nitin-OS — My Own Operating System</h3>
+        <p>My own Kali-style desktop operating system — released and working. Full desktop with all
+        default security tools, my own nitin- commands, Google Chrome, Windows/Kali modes, and a
+        bootable ISO you can download in 3 parts from GitHub. Login: nitin / nitin.</p>
         <div class="tags"><span class="hot">Debian</span><span>Linux</span><span>Bash</span><span>GitHub Actions</span><span>Live ISO</span></div>
-        <div class="foot"><span class="badge">BUILDING NOW</span>
-          <span class="ask">Ask about this project →</span></div>
-      </article>
+        <div class="foot"><span class="badge">RELEASED ✓</span>
+          <span class="ask">View on GitHub ↗</span></div>
+      </a>
 
       <article class="card proj rv" data-cat="cyber">
         <div class="cat">Cybersecurity · Case Study</div>
@@ -974,7 +974,7 @@ filterBtns.forEach(function(btn){
 });
 
 /* ---------- project cards -> email contact ---------- */
-document.querySelectorAll("#projGrid .proj").forEach(function(card){
+document.querySelectorAll("#projGrid .proj").forEach(function(card){ if(card.tagName==="A") return;
   var title = card.querySelector("h3").textContent.trim();
   card.setAttribute("tabindex", "0");
   card.setAttribute("role", "link");
